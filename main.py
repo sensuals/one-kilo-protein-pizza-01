@@ -1,15 +1,16 @@
 import os
 
 ENTRY = (
-    "Make this when one chicken breast in the fridge has a deadline: a "
-    "1 kg pizza with 166g protein. The 320g crust (210g strong flour, "
-    "90g Greek yogurt, 20g water, yeast, salt; 33g protein) blisters at "
-    "the edges and stays chewy. Add 120g garlic tomato sauce (2g), 170g "
-    "mozzarella plus 30g parmesan (48g), 260g grilled chicken breast "
-    "(81g; rotisserie chicken works), 90g peppers, red onion and "
-    "spinach (2g), then 10g chilli honey. Bake on a preheated tray at "
-    "250C for 12-14 minutes, until the cheese bubbles. Eight slices, "
-    "about 21g protein each, with a real cheese pull."
+    "Make this when one chicken breast has a deadline: a "
+    "1 kg pizza with 166g protein. Stir 210g strong flour, 90g Greek "
+    "yogurt, 20g water, yeast, salt into a 320g crust (33g protein); "
+    "rest 10 minutes, roll thin. Crisp edges, chewy middle. Spread "
+    "120g garlic tomato sauce (2g), 170g mozzarella and 30g "
+    "parmesan (48g), 260g grilled chicken breast (81g; rotisserie "
+    "chicken works), 90g peppers, red onion and spinach (2g), and 10g "
+    "chilli honey. Bake on a preheated tray at 250C for 12-14 "
+    "minutes, until the cheese bubbles and browns. 8 "
+    "slices, about 21g protein each, with a long cheese pull."
 )
 
 
